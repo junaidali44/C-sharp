@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\bin\Debug\Session7(Oop-Encapsulation).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\bin\Debug\Session7(Oop-Encapsulation).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\bin\Debug\Session7(Oop-Encapsulation).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\obj\Debug\Session7(Oop-Encapsulation).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\obj\Debug\Session7(Oop-Encapsulation).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\obj\Debug\Session7(Oop-Encapsulation).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session7(Oop-Encapsulation)\obj\Debug\Session7(Oop-Encapsulation).pdb

@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\bin\Debug\dowhileloop(task).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\bin\Debug\dowhileloop(task).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\bin\Debug\dowhileloop(task).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\obj\Debug\dowhileloop(task).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\obj\Debug\dowhileloop(task).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\obj\Debug\dowhileloop(task).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\dowhileloop(task)\dowhileloop(task)\obj\Debug\dowhileloop(task).pdb

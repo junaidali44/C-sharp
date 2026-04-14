@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\bin\Debug\Session-15(Generic-Collections).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\bin\Debug\Session-15(Generic-Collections).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\bin\Debug\Session-15(Generic-Collections).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\obj\Debug\Session-15(Generic-Collections).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\obj\Debug\Session-15(Generic-Collections).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\obj\Debug\Session-15(Generic-Collections).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-15(Generic-Collections)\obj\Debug\Session-15(Generic-Collections).pdb

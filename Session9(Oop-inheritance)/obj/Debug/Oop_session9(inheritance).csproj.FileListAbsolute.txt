@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\obj\Debug\Oop_session9(inheritance).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\obj\Debug\Oop_session9(inheritance).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\bin\Debug\Oop_session9(inheritance).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\bin\Debug\Oop_session9(inheritance).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\bin\Debug\Oop_session9(inheritance).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\obj\Debug\Oop_session9(inheritance).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Oop_session9(inheritance)\obj\Debug\Oop_session9(inheritance).pdb

@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\bin\Debug\Arrays.exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\bin\Debug\Arrays.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\bin\Debug\Arrays.pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\obj\Debug\Arrays.csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\obj\Debug\Arrays.csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\obj\Debug\Arrays.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Arrays\obj\Debug\Arrays.pdb

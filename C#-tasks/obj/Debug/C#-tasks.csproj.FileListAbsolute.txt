@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\bin\Debug\C#-tasks.exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\bin\Debug\C#-tasks.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\bin\Debug\C#-tasks.pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\obj\Debug\C#-tasks.csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\obj\Debug\C#-tasks.csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\obj\Debug\C#-tasks.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\C#-tasks\obj\Debug\C#-tasks.pdb

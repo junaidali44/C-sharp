@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\obj\Debug\C#-Session10(Polymorhphism).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\obj\Debug\C#-Session10(Polymorhphism).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\bin\Debug\C#-Session10(Polymorhphism).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\bin\Debug\C#-Session10(Polymorhphism).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\bin\Debug\C#-Session10(Polymorhphism).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\obj\Debug\C#-Session10(Polymorhphism).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#-Session11(Polymorhphism)\obj\Debug\C#-Session10(Polymorhphism).pdb

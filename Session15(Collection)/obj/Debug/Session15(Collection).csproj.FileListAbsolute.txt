@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\bin\Debug\Session15(Collection).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\bin\Debug\Session15(Collection).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\bin\Debug\Session15(Collection).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\obj\Debug\Session15(Collection).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\obj\Debug\Session15(Collection).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\obj\Debug\Session15(Collection).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session15(Collection)\obj\Debug\Session15(Collection).pdb

@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\bin\Debug\session13(properties _and_indexers).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\bin\Debug\session13(properties _and_indexers).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\bin\Debug\session13(properties _and_indexers).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\obj\Debug\session13(properties _and_indexers).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\obj\Debug\session13(properties _and_indexers).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\obj\Debug\session13(properties _and_indexers).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\session13(properties _and_indexers)\obj\Debug\session13(properties _and_indexers).pdb

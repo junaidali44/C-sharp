@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\bin\Debug\Session-14(namespaces).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\bin\Debug\Session-14(namespaces).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\bin\Debug\Session-14(namespaces).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\obj\Debug\Session-14(namespaces).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\obj\Debug\Session-14(namespaces).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\obj\Debug\Session-14(namespaces).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\C#\Session-14(namespaces)\obj\Debug\Session-14(namespaces).pdb

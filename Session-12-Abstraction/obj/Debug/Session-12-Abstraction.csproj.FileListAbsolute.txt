@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\bin\Debug\Session-12-Abstraction.exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\bin\Debug\Session-12-Abstraction.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\bin\Debug\Session-12-Abstraction.pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\obj\Debug\Session-12-Abstraction.csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\obj\Debug\Session-12-Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\obj\Debug\Session-12-Abstraction.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\Session-12-Abstraction\obj\Debug\Session-12-Abstraction.pdb

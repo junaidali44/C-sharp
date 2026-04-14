@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\obj\Debug\session7(Oop).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\obj\Debug\session7(Oop).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\bin\Debug\session7(Oop).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\bin\Debug\session7(Oop).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\bin\Debug\session7(Oop).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\obj\Debug\session7(Oop).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\session7(Oop)\obj\Debug\session7(Oop).pdb

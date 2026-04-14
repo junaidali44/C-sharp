@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\bin\Debug\jaggedArray.exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\bin\Debug\jaggedArray.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\bin\Debug\jaggedArray.pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\obj\Debug\jaggedArray.csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\obj\Debug\jaggedArray.csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\obj\Debug\jaggedArray.exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\jaggedArray\obj\Debug\jaggedArray.pdb

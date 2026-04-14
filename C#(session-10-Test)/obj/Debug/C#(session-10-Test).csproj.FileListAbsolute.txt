@@ -1,0 +1,7 @@
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\bin\Debug\C#(session-10-Test).exe.config
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\bin\Debug\C#(session-10-Test).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\bin\Debug\C#(session-10-Test).pdb
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\obj\Debug\C#(session-10-Test).csproj.AssemblyReference.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\obj\Debug\C#(session-10-Test).csproj.CoreCompileInputs.cache
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\obj\Debug\C#(session-10-Test).exe
+C:\Users\std1\source\repos\(AI202411C1+10C)\New folder\C#(session-10-Test)\obj\Debug\C#(session-10-Test).pdb
